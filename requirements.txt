@@ -1,0 +1,15 @@
+llama-index-core
+llama-index-llms-gemini
+llama-index-multi-modal-llms-gemini
+llama-index-embeddings-huggingface
+llama-index-embeddings-clip
+llama-index-vector-stores-qdrant
+qdrant-client
+pymupdf
+streamlit
+python-dotenv
+git+https://github.com/openai/CLIP.git
+torch
+transformers
+docx2txt
+python-pptx
