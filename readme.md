@@ -27,7 +27,7 @@ This is a **Retrieval-Augmented Generation (RAG)** system. Here is the flow:
 2.  **Create an Environment File:**
     Create a file named `.env` in the root folder and add your key:
     
-    GOOGLE_API_KEY=AIzaSy_YOUR_API_KEY_HERE
+    GOOGLE_API_KEY=YOUR_API_KEY_HERE
 
 3.  **Install Dependencies:**
     Open your terminal and run:
